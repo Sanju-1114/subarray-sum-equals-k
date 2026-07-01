@@ -2,6 +2,8 @@
 
 This repository contains a C++ solution to find the number of subarrays in a given array that sum up to a target value `k`. The solution uses an optimal approach with hashing to achieve efficient performance.
 
+---
+
 ## Problem Description
 
 Given an array of integers `nums` and an integer `k`, return the total number of continuous subarrays whose sum equals `k`.
