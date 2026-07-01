@@ -15,6 +15,8 @@ Output: 2
 Explanation: The subarrays with sum 33 are [9,4,20] and [20,3,10].
 ```
 
+---
+
 ## Solution
 
 The repository includes a C++ implementation in the file `hashing_subarray_sum_eqauls_K.cpp`. Two approaches are provided:
