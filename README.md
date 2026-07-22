@@ -31,6 +31,8 @@ The repository includes a C++ implementation in the file `hashing_subarray_sum_e
    - Space Complexity: O(n)
    - Uses a prefix sum technique combined with an unordered map to store the frequency of prefix sums. This allows for efficient counting of subarrays with sum `k`.
 
+---
+
 ### How the Optimal Solution Works
 - Compute the prefix sum for each index in the array.
 - Use an unordered map to store the frequency of prefix sums encountered.
