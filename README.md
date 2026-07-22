@@ -44,6 +44,8 @@ The repository includes a C++ implementation in the file `hashing_subarray_sum_e
 ## Files
 - `hashing_subarray_sum_eqauls_K.cpp`: Contains the C++ code with both brute force (commented) and optimal solutions.
 
+---
+
 ## Usage
 1. Clone the repository:
    ```bash
