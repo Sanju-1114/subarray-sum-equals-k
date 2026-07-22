@@ -56,6 +56,8 @@ The repository includes a C++ implementation in the file `hashing_subarray_sum_e
    ```
 3. The program will output the number of subarrays with sum equal to `k` for the example input.
 
+---
+
 ## Example Input/Output
 For the input:
 ```cpp
