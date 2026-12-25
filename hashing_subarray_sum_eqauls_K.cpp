@@ -25,7 +25,11 @@ using namespace std;
 // }
 
 
-//Optimal code                              TC:O(n)     SC : O(n) 
+
+// Optimal code                             
+// TC:O(n)     
+// SC : O(n) 
+
 int subarraySum(vector<int> &nums, int k){
     int n = nums.size();
     int count = 0;
