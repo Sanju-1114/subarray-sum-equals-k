@@ -59,8 +59,7 @@ int subarraySum(vector<int> &nums, int k){
 }
 
 
-int main()
-{
+int main(){
 
     vector<int> vec = {9,4,20,3,10,5};
     int k = 33;
