@@ -9,6 +9,7 @@
 using namespace std;
 
            // Brute Force Approach             TC:O(n^2)     SC : O(1) 
+
 // int subarraySum(vector<int> &nums, int k){
 //     int n = nums.size();
 //     int count = 0;
@@ -22,6 +23,7 @@ using namespace std;
 //     }
 //     return count;
 // }
+
 
 //Optimal code                              TC:O(n)     SC : O(n) 
 int subarraySum(vector<int> &nums, int k){
